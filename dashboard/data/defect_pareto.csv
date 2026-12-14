@@ -1,0 +1,7 @@
+defect_type,welds,share_pct,cumulative_pct
+Porosity,46,40.0000,40.0000
+Lack of fusion,21,18.2609,58.2609
+Slag inclusion,17,14.7826,73.0435
+Incomplete penetration,16,13.9130,86.9565
+Undercut,13,11.3043,98.2609
+Crack,2,1.7391,100.0000

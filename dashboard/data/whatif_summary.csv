@@ -1,0 +1,13 @@
+metric,scenario,median,lowest,highest
+late_pct,6 welders,18.9750,0.1300,59.5600
+late_pct,7 welders,2.1000,0.0000,34.8600
+late_pct,7 minus 6,-12.6900,-50.6200,0.0000
+lead_days,6 welders,9.9200,4.9300,19.4600
+lead_days,7 welders,5.9450,4.4500,11.8100
+lead_days,7 minus 6,-3.9750,-8.3300,-0.4800
+weld_util_pct,6 welders,88.7500,79.6400,95.3500
+weld_util_pct,7 welders,79.3300,68.1900,90.4700
+weld_util_pct,7 minus 6,-10.2250,-12.4500,-3.3800
+weld_wait_share_pct,6 welders,73.3650,27.3800,87.0500
+weld_wait_share_pct,7 welders,42.9350,14.2800,76.1700
+weld_wait_share_pct,7 minus 6,-25.0350,-39.1100,-9.5100
